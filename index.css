@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-space: "Space Mono", monospace;
+  --font-courier: "Courier New", Courier, monospace;
+
+  --color-galactica-bg: #000000;
+  --color-galactica-surface: #0f0f0f;
+  --color-galactica-border: #2a2a2a;
+  --color-galactica-primary: #7c6ff7;
+  --color-galactica-text: #ffffff;
+  --color-galactica-subtext: #555555;
+  --color-galactica-label: #666666;
+  --color-galactica-body: #cccccc;
+  --color-galactica-badge-bg: rgba(22, 163, 74, 0.1);
+  --color-galactica-badge-border: #16a34a;
+  --color-galactica-badge-text: #4ade80;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.grid-bg {
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px), 
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-galactica-border);
+  }
+}
+
+.font-space { font-family: var(--font-space); }
+.font-courier { font-family: var(--font-courier); }
+
